@@ -44,6 +44,12 @@ public class Store extends BaseTimeEntity {
         return new Store(name);
     }
 
+    /**
+     * Entity 검증:
+     * - 도메인 객체가 항상 올바른 상태를 유지하도록 보장
+     *
+     * @param name
+     */
     private static void validateName(String name) {
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Store Name cannot be null or blank");
